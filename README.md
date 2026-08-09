@@ -18,7 +18,7 @@ The goal was to replicate a real-world production-level website and improve atte
 
 ## 🚀 Live Demo
 
-🔗 https://bholushubhankaranokha.github.io/Razorpay-Clone/
+🔗 https://github.com/rajaraj3940-droid/razorpay_clone_website.git
 
 
 ## 🛠 Tech Stack
@@ -29,13 +29,13 @@ The goal was to replicate a real-world production-level website and improve atte
 
 ## 👨‍💻 Author
 
-**Bholu Shubhankar Anokha**  
-B.Tech – Artificial Intelligence & Data Science  
+**Raja Raj**  
+MCA – Artificial Intelligence & Machine Learning  
 
 
 ## 📬 Connect With Me
 
-- 🔗 **LinkedIn** – [Bholu Shubhankar Anokha](https://www.linkedin.com/in/bholushubhankaranokha/)
+- 🔗 **LinkedIn** – [Raja Raj](https://www.linkedin.com/in/rajaraj39/)
 
 
 ## 📸 Project Preview
